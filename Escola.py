@@ -2,6 +2,7 @@ from operator import length_hint
 
 print("NOTAS - Média")
 nome = input("Qual nome do aluno: ")
+nota=input("Digite a nota do aluno: ")
 
 Notas={
     "Joana Andrade":100.00,
@@ -11,6 +12,6 @@ Notas={
     "Cassiano Costa":50.00,
 }
 
-Notas[nome]=70.00
+Notas[nome]=nota
 
 print(Notas)
